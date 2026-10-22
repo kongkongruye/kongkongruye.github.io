@@ -1,0 +1,17 @@
+baseURL = "https://kongkongruye.github.io/"
+languageCode = "zh-cn"
+title = "kongkongruye 的博客"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[params]
+  description = "AI 生成内容与个人技术科普博客"
+  ShowReadingTime = true
+  ShowShareButtons = true
+
+[params.homeInfoParams]
+  Title = "欢迎"
+  Content = "这里归档 AI 生成内容与技术科普文章。"
+
+[params.profileMode]
+  enabled = false
