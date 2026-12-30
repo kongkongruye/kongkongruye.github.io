@@ -15,3 +15,9 @@ enableRobotsTXT = true
 
 [params.profileMode]
   enabled = false
+
+[[menu.main]]
+  identifier = "dst-voice-life-assistant"
+  name = "饥荒模组"
+  url = "https://kongkongruye.github.io/dst-voice-life-assistant/"
+  weight = 10
